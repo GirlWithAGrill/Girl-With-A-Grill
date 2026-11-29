@@ -3731,7 +3731,14 @@ if(d.contactEmail){
 const a=document.createElement("a");
 
 a.className="btn";
+const contactDestination=String(d.contactEmail).trim();
+if(/^https?:\/\//i.test(contactDestination)){
+a.href=safeURL(contactDestination);
+a.target="_blank";
+a.rel="noopener";
+}else{
 a.href=`mailto:${d.contactEmail}`;
+}
 a.textContent=d.contactLabel||"Connect";
 
 mount.appendChild(a);
@@ -4427,3 +4434,6 @@ setInterval(tick,POLL_INTERVAL);
 
 </body>
 </html>
+
+
+
