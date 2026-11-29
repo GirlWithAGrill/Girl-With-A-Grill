@@ -42,12 +42,21 @@
     }
   ],
   "mediaGateway": {
-    "enabled": false,
+    "enabled": true,
     "collections": [
       {
-        "id": "collection-1783820011390-b6c047e8c036d8",
-        "title": "Add Media",
-        "items": []
+        "id": "collection-1795951743850-ec3261f896efe",
+        "title": "Bio",
+        "items": [
+          {
+            "id": "item-1795951771662-6f3dca094f9ff",
+            "title": "Our Story",
+            "description": "",
+            "thumbnail": "./media/thumb-item-1795951771662-6f3dca094f9ff-1795951795059.png",
+            "url": "./media/media-item-1795951771662-6f3dca094f9ff-1795951793628.jpg",
+            "access": "public"
+          }
+        ]
       }
     ],
     "presentation": {
