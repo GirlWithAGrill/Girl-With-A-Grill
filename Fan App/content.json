@@ -1,8 +1,8 @@
 {
   "name": "Girl With A Grill App",
   "bio": "Food That Hit Different!",
-  "contactEmail": "girlwithagrill@gmail.com",
-  "contactLabel": "Email",
+  "contactEmail": "https://www.girlwithagrill.org/contact?shem=aimgspe,i3ppal,",
+  "contactLabel": "Catering",
   "backgroundColor": "#000000",
   "background": {
     "enabled": true,
