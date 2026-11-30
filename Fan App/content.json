@@ -67,7 +67,30 @@
     },
     "externalMedia": []
   },
-  "supporters": [],
+  "supporters": [
+    {
+      "id": "supporter-1796044939901-66846190d30d7",
+      "type": "supporter",
+      "name": "Leona Emm",
+      "tagline": "",
+      "description": "Make up And Beauty",
+      "thumbnail": "./media/supporter-supporter-1796044939901-66846190d30d7-1796045039480.png",
+      "url": "https://leona-emm.github.io/LeonaEmm_App/Fan%20App/",
+      "buttonText": "Visit",
+      "enabled": true
+    },
+    {
+      "id": "supporter-1796045015185-f871068f1f66a",
+      "type": "supporter",
+      "name": "Building Kings And Queens",
+      "tagline": "",
+      "description": "Non Profit",
+      "thumbnail": "./media/supporter-supporter-1796045015185-f871068f1f66a-1796045056320.png",
+      "url": "https://buildingkingsqueens.github.io/Building_Kings_Queens-App/Fan%20App/index.html",
+      "buttonText": "Visit",
+      "enabled": true
+    }
+  ],
   "community": {
     "enabled": true,
     "provider": "custom",
